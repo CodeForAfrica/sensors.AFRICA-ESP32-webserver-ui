@@ -7,7 +7,7 @@
     "csso": "^5.0.5",
     "express": "^5.2.1",
     "glob": "^13.0.6",
-    "html-minifier-next": "^5.2.2",
+    "html-minifier-next": "^9.1.2",
     "imagemin": "^9.0.1",
     "imagemin-mozjpeg": "^10.0.0",
     "imagemin-pngquant": "^10.0.0",
