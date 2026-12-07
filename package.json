@@ -17,7 +17,7 @@
     "purgecss": "^8.0.0",
     "sharp": "^0.34.5",
     "svgo": "^4.0.1",
-    "terser": "^5.46.1"
+    "terser": "^5.51.4"
   },
   "description": "Web server user interface development for ESP32 boards.",
   "homepage": "https://github.com/CodeForAfrica/sensors.AFRICA-ESP32-webserver-ui#readme",
